@@ -202,7 +202,7 @@ Orders flow through a strict state machine, governed by the Admin Dashboard and 
 
 ---
 
-## 🎓 Internship Highlights / Concepts Demonstrated
+## 🎓 Important Highlights / Concepts Demonstrated
 
 This project serves as a comprehensive demonstration of production-ready software engineering:
 
@@ -289,13 +289,3 @@ npm run dev
 ```
 
 ---
-
-## 👨‍💻 Author
-
-**Built with passion by a full-stack engineer focused on building scalable, event-driven systems and beautiful user experiences.**
-
-- 💼 **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- 🐙 **GitHub:** [Your GitHub](https://github.com/yourusername)
-- 🌐 **Portfolio:** [Your Website](https://yourwebsite.com)
-
-*If you found this project interesting, feel free to star the repository or reach out for a chat about system design and backend architecture!*
